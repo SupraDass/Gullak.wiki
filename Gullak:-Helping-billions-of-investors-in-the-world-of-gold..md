@@ -4,19 +4,19 @@
 
 
 # Table of Contents
-[1. Terms of Use](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#terms-of-use)
+[1. Terms of Use](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#terms-of-use)
 
-[2. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#why-gullak)
+[2. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#why-gullak)
 
-[3. Eligibility](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#eligibility)
+[3. Eligibility](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#eligibility)
 
-[4. New Unique Features](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#new-unique-features)
+[4. New Unique Features](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#new-unique-features)
 
-[5. How to get started?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#how-to-get-started)
+[5. How to get started?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#how-to-get-started)
 
-[6. How to withdraw and get the gold delivered?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#how-to-withdraw-and-get-the-gold-delivered)
+[6. How to withdraw and get the gold delivered?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#how-to-withdraw-and-get-the-gold-delivered)
 
-[7. Contact Us](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#contact-us)
+[7. Contact Us](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billions-of-investors-in-the-world-of-gold./_edit#contact-us)
 
 # Terms of Use
 Welcome to Gullak! We invite you to access and use the services we provide, but please note that your invitation is subject to your agreement with these [Terms of Use](https://github.com/SupraDass/Gullak/files/9340323/Terms.of.Use.Gullak.docx). This document describes in detail your rights and our rights relating to Gullak's services. So, please do refer to the document provided carefully.
