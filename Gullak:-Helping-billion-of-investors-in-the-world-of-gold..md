@@ -4,9 +4,9 @@
 
 
 # Table of Contents
-[1. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#why-gullak)
+[1. Terms of Use](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#terms-of-use)
 
-[2. Terms of Use](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#terms-of-use)
+[2. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#why-gullak)
 
 [3. Eligibility](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#eligibility)
 
@@ -18,12 +18,11 @@
 
 [7. Contact Us](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#contact-us)
 
+# Terms of Use
+Welcome to Gullak! We invite you to access and use the services we provide, but please note that your invitation is subject to your agreement with these [Terms of Use](https://github.com/SupraDass/Gullak/files/9340323/Terms.of.Use.Gullak.docx). This document describes in detail your rights and our rights relating to Gullak's services. So, please do refer to the document provided carefully.
 
 # Why Gullak?
 Gullak is an online application built for mobile devices and is now available for Android, this app will help you invest in [gold](https://en.wikipedia.org/wiki/Gold) securely with ease. Now, you can invest in gold in various ways. One of the best ways provided is "Autopay" which allows you to invest in gold on a daily basis starting from a bare minimum range of Rs.10 to Rs.1000 via any Indian payment gateway service for eg. [UPI](https://en.wikipedia.org/wiki/Unified_Payments_Interface) (GPay, PhonePe, Paytm etc.), Debit Cards, Credit Cards and net banking. The mission is to help India's population grow their wealth by giving its people ways to save easily & invest smartly. Gullak aims to create an all-inclusive ecosystem of saving which is accessible to all. The system of automation along with an easily operated application and secure investments in digital gold ensures a wealthier India.
-
-# Terms of Use
-Welcome to Gullak! We invite you to access and use the services we provide, but please note that your invitation is subject to your agreement with these [Terms of Use](https://github.com/SupraDass/Gullak/files/9340323/Terms.of.Use.Gullak.docx). This document describes in detail your rights and our rights relating to Gullak's services. So, please do refer to the document provided carefully.
 
 # Eligibility
 1) You are 18+ years of age.
