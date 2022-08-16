@@ -92,7 +92,7 @@ Step 2: Select either "Daily Savings" or "Save on every spend" and enter the amo
 
 Step 3: You can now sell your gold at the [market price](https://www.investopedia.com/terms/m/market-price.asp) and transfer the money to your desired account within 12-48 hours.
 
-## In case of delivery
+## In case of delivery:
 Please do read the following document very carefully and if you're still confused contact @support@gullak.money. [Tap here](https://github.com/SupraDass/Gullak/files/9348311/Delivery.of.Gold.docx)  to access the document.
 
 # Contact Us
