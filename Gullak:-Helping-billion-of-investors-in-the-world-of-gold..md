@@ -1,18 +1,18 @@
 # Article - Gullak
 # Table of Contents
-[1. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/_new#why-gullak)
+[1. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#why-gullak)
 
-[2. Terms of Use](https://github.com/SupraDass/Gullak/wiki/_new#terms-of-use)
+[2. Terms of Use](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#terms-of-use)
 
-[3. Eligibility](https://github.com/SupraDass/Gullak/wiki/_new#eligibility)
+[3. Eligibility](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#eligibility)
 
-[4. New Unique Features](https://github.com/SupraDass/Gullak/wiki/_new#new-unique-features)
+[4. New Unique Features](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#new-unique-features)
 
-[5. How to get started?]
+[5. How to get started?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#how-to-get-started)
 
-[6. How to withdraw and get the gold delivered?]
+[6. How to withdraw and get the gold delivered?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#how-to-withdraw-and-get-the-gold-delivered)
 
-[7. Contact]
+[7. Contact Us](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#contact-us)
 
 
 # Why Gullak?
@@ -55,7 +55,47 @@ Step 2: Tap open the Gullak App. Here, you will enter your phone number and prov
 
 Step 3: After you have entered the OTP and created the account please fill in the account details.
 
-![Untitled](https://user-images.githubusercontent.com/110698189/184801450-163143e8-685f-450b-adf3-92755e791bf4.png)
+![Untitled2](https://user-images.githubusercontent.com/110698189/184802551-f44b78c5-7c22-4661-92f5-efcca00bbfe0.png)
+
+Step 4: Setup your "Autopay" from the same menu as "Accounts Details". Select your payment method and continue saving money in gold any way you prefer. After completion, your setup should look like the [second diagram](https://user-images.githubusercontent.com/110698189/184804358-23bc466f-00f1-44f8-856b-e11536014426.png) mentioned below.
+
+![Untitled](https://user-images.githubusercontent.com/110698189/184803582-aacaa30e-9314-488d-8b98-6bf4571c6676.png)
+
+![Screenshot_20220816-100826](https://user-images.githubusercontent.com/110698189/184804358-23bc466f-00f1-44f8-856b-e11536014426.png)
+
+Step 5: Browse through the app! You have now started saving money in gold.
+
+Step 6: Let's start "Save on Every Spend" also. Go back to the same menu as "Account Details" and "Autopay", select "Save on Every spend" set up your payment method and allow access to your phone's message app to help it operate.
+
+![Untitled3](https://user-images.githubusercontent.com/110698189/184805536-71a9e0ae-6eda-49c4-a12e-ef10f2ebcee2.png)
+
+Step 7: Select your mode of "Save on every spend" either "Rounding off to the next" or "Use Multiplier" as per your preference.
+
+![ss mult](https://user-images.githubusercontent.com/110698189/184806236-21c837e4-6f7c-45ad-811f-4f232d5683c3.png)
+
+![ss round offf](https://user-images.githubusercontent.com/110698189/184806248-6a997534-9f65-4824-aa30-03c541d2bc02.png)
 
 
+# How to withdraw and get the gold delivered? 
+## In case of Withdrawal:
+Step 1: Go to your main menu where you can see your savings. Click on "Withdraw" on the same page as shown below.
+
+![ss withdraw time](https://user-images.githubusercontent.com/110698189/184808291-42d6764b-da83-448a-8e6e-fa7e129a864f.png)
+
+Step 2: Select either "Daily Savings" or "Save on every spend" and enter the amount you want to withdraw. [Click here](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#new-unique-features) to know what is "Daily Savings" and "Save one every spend".
+
+![ss withdraw](https://user-images.githubusercontent.com/110698189/184808566-ddba93a1-b0b9-4b1e-9744-2ad4788a926a.png)
+
+Step 3: You can now sell your gold at the [market price](https://www.investopedia.com/terms/m/market-price.asp) and transfer the money to your desired account within 12-48 hours.
+
+## In case of delivery
+Please do read the following document very carefully and if you're still confused contact @support@gullak.money. [Tap here](https://github.com/SupraDass/Gullak/files/9348311/Delivery.of.Gold.docx)  to access the document.
+
+# Contact Us
+
+FINTERNET TECHNOLOGIES PRIVATE LIMITED
+Mohan Kheda Impex No.8/13, Basavaraju Market, O.K. Road, Bengaluru, Karnataka, 560002
+
+Tel: +91 - 7026259502
+Email: support@gullak.money
 
