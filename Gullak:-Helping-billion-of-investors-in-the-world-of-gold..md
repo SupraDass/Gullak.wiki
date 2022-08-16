@@ -1,4 +1,8 @@
 # Article - Gullak
+
+![gold-metal-gold-bar-wallpaper-preview](https://user-images.githubusercontent.com/110698189/184812314-18e12925-dc64-43f9-b18b-fa3fb65c9a6d.jpg)
+
+
 # Table of Contents
 [1. Why Gullak?](https://github.com/SupraDass/Gullak/wiki/Gullak%3A-Helping-billion-of-investors-in-the-world-of-gold./_edit#why-gullak)
 
